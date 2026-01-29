@@ -1,16 +1,25 @@
-# React + Vite
+# Rick and Morty Character Search (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi React sederhana untuk menampilkan daftar karakter **Rick and Morty** menggunakan API publik, dengan fitur **search menggunakan tombol**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Fitur
 
-## React Compiler
+- Menampilkan daftar karakter dari Rick and Morty API
+- Search karakter berdasarkan **nama**
+- Search hanya dijalankan setelah **klik tombol**
+- UI sederhana dengan Tailwind CSS
+- Component terpisah (`Search` & `Card`)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Teknologi yang Digunakan
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (Vite)
+- JavaScript (ES6)
+- Tailwind CSS
+- Rick and Morty Public API
+
+## Screenshot
+![Tampilan Home](img/rick.png)
