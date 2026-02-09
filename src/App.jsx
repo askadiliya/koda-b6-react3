@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import Search from "./componets/Search";
-import Card from "./componets/Card"
+import Search from "./components/Search";
+import Card from "./components/Card"
 
 function App() {
   const [characters, setCharacters] = useState([]);
@@ -23,7 +23,7 @@ function App() {
 
   return (
 
-    <div className="bg-gray-800">
+    <div className="bg-gray-800 px-5">
       <Search
         inputSearch={inputSearch}
         setInputSearch={setInputSearch} 
