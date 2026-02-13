@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Search from "./components/Search";
-import Card from "./components/Card"
+import Card from "./components/Card";
 
 function App() {
   const [characters, setCharacters] = useState([]);
@@ -22,22 +22,25 @@ function App() {
   );
 
   return (
+    <div className="min-h-screen bg-gray-800 px-4 sm:px-8 md:px-16 py-6">
+      
+      <h1 className="text-white text-xl sm:text-2xl md:text-3xl font-bold text-center mb-6">
+        Rick and Morty Characters
+      </h1>
 
-    <div className="bg-gray-800 px-5">
       <Search
         inputSearch={inputSearch}
-        setInputSearch={setInputSearch} 
+        setInputSearch={setInputSearch}
         onSearch={handleSearch}
       />
 
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-6">
-      {filteredCharacters.map((char) => (
-        <Card key={char.id} character={char} />
-      ))}
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-6">
+        {filteredCharacters.map((char) => (
+          <Card key={char.id} character={char} />
+        ))}
+      </div>
     </div>
-    </div>
-    
-  )
+  );
 }
 
 export default App;
